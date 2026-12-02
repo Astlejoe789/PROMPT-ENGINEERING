@@ -1,97 +1,101 @@
-## Name : ASTLE JOE A S
-## Register No : 212224240019
 
+# EX-1: Generative AI and Large Language Models (LLMs)
 
-# Aim:	Comprehensive Report on the Fundamentals of Generative AI and Large Language Models (LLMs)
-Experiment:
-Develop a comprehensive report for the following exercises:
-1.	Explain the foundational concepts of Generative AI. 
-2.	Focusing on Generative AI architectures. (like transformers).
-3.	Generative AI applications.
-4.	Generative AI impact of scaling in LLMs.
+## Name
+ASTLE JOE A S
 
-# Algorithm: 
-## Step 1: Define Scope and Objectives
-1.1 Identify the goal of the report (e.g., educational, research, tech overview)
+## Register Number
+212224240019
 
-1.2 Set the target audience level (e.g., students, professionals)
+## Aim
+To study the fundamentals, architectures, applications and scaling of Generative AI and LLMs, and compare different Generative AI tools using identical prompts.
 
-1.3 Draft a list of core topics to cover
+## Experiment
+1. Explain the fundamentals of Generative AI.
+2. Study Generative AI architectures, especially Transformers.
+3. Explore Generative AI applications.
+4. Understand the impact of scaling in LLMs.
+5. Study how LLMs are built and trained.
 
-## Step 2: Create Report Skeleton/Structure
+## Algorithm
 
-2.1 Title Page
+### Step 1: Define Scope and Objectives
+1. Identify the purpose of the report.
+2. Define the target audience.
+3. List the core topics.
 
-2.2 Abstract or Executive Summary
+### Step 2: Create Report Structure
+1. Prepare the title page.
+2. Write the abstract and introduction.
+3. Organize the main sections.
+4. Add conclusion and references.
 
-2.3 Table of Contents
+### Step 3: Research and Data Collection
+1. Collect information from academic papers and official documentation.
+2. Gather definitions, examples and diagrams.
+3. Verify information and cite sources.
 
-2.4 Introduction
+### Step 4: Content Development
+1. Explain each topic in simple language.
+2. Include examples and technical explanations.
+3. Add diagrams and comparison tables.
 
-2.5 Main Body Sections:
+### Step 5: Visual Enhancement
+1. Prepare architecture diagrams and charts.
+2. Use Canva, Word or PowerPoint.
+3. Include code snippets if required.
 
-•	Introduction to AI and Machine Learning
-•	What is Generative AI?
-•	Types of Generative AI Models (e.g., GANs, VAEs, Diffusion Models)
-•	Introduction to Large Language Models (LLMs)
-•	Architecture of LLMs (e.g., Transformer, GPT, BERT)
-•	Training Process and Data Requirements
-•	Use Cases and Applications (Chatbots, Content Generation, etc.)
-•	Limitations and Ethical Considerations
-•	Future Trends
+### Step 6: Review and Edit
+1. Check grammar and spelling.
+2. Verify technical accuracy.
+3. Ensure proper formatting.
 
-2.6 Conclusion
+### Step 7: Finalize and Export
+1. Prepare the final report.
+2. Export it as PDF.
+3. Submit the report with prompts and comparison results.
 
-2.7 References
-________________________________________
-## Step 3: Research and Data Collection
+## Prompts Used
 
-3.1 Gather recent academic papers, blog posts, and official docs (e.g., OpenAI, Google AI)
+### Prompt 1: Fundamentals of Generative AI
+Explain the fundamentals of Generative AI, including its definition, working principle, types of models, training data, applications, advantages and limitations. Use simple examples.
 
-3.2 Extract definitions, explanations, diagrams, and examples
+### Prompt 2: Generative AI Architectures
+Explain GANs, VAEs, Diffusion Models and Transformers. Describe self-attention, encoder and decoder structures, and compare their advantages and applications.
 
-3.3 Cite all sources properly
-________________________________________
-## Step 4: Content Development
-4.1 Write each section in clear, simple language
+### Prompt 3: Generative AI Applications
+Explain the applications of Generative AI in healthcare, software engineering, education, image generation and industrial engineering. Mention the architecture used and its benefits.
 
-4.2 Include diagrams, figures, and charts where needed
+### Prompt 4: Scaling in LLMs
+Explain the impact of scaling in LLMs. Discuss model parameters, training data, computational resources, scaling laws, performance, cost and limitations.
 
-4.3 Highlight important terms and definitions
+### Prompt 5: How LLMs Are Built
+Explain how LLMs are developed, including data collection, preprocessing, tokenization, Transformer architecture, pretraining, fine-tuning, evaluation and deployment.
 
-4.4 Use examples and real-world analogies for better understanding
-________________________________________
-## Step 5: Visual and Technical Enhancement
-5.1 Add tables, comparison charts (e.g., GPT-3 vs GPT-4)
+## AI Tools Used
+1. Perplexity AI
+2. Google Gemini
 
-5.2 Use tools like Canva, PowerPoint, or LaTeX for formatting
+The same five prompts were submitted to both tools.
 
-5.3 Add code snippets or pseudocode for LLM working (optional)
-________________________________________
-## Step 6: Review and Edit
+## Comparison Criteria
 
-6.1 Proofread for grammar, spelling, and clarity
+| Criteria | Description |
+|---|---|
+| Accuracy | Correctness of information |
+| Creativity | Originality of responses |
+| Hallucination | Incorrect or unsupported information |
+| Reasoning | Logical explanation |
+| Speed | Time taken to respond |
+| Engineering Usefulness | Practical engineering applications |
 
-6.2 Ensure logical flow and consistency
+## Output
 
-6.3 Validate technical accuracy
-
-6.4 Peer-review or use tools like Grammarly or ChatGPT for suggestions
-________________________________________
-## Step 7: Finalize and Export
-7.1 Format the report professionally
-
-7.2 Export as PDF or desired format
-
-7.3 Prepare a brief presentation if required (optional)
-
-
-
-# Output
+**Comparative Analysis of Generative AI Tools**
 
 <img width="1774" height="887" alt="Comparative Analysis of Generative AI Tools" src="https://github.com/user-attachments/assets/1c1ff611-7283-4155-8fa2-7648678b7e02" />
 
+## Result
 
-# Result
+The experiment compared Perplexity AI and Gemini AI using five identical prompts. Both tools produced useful technical responses with good accuracy, creativity, reasoning, speed and engineering usefulness. However, their outputs require fact-checking to identify possible hallucinations.
 
-The experiment compared Perplexity AI and Gemini AI using five identical prompts. Both produced useful technical responses with good accuracy, creativity, reasoning, speed, and engineering usefulness. However, their outputs require fact-checking to identify possible hallucinations.
